@@ -1,0 +1,39 @@
+@import url("page1.css") ;
+h2 {
+    text-align: left;
+}
+
+.p_lightgreen_line{
+    /*Колір тексту, змінений, бо не видно */
+    color : darkmagenta;
+    /*Підкреслення тексту */
+    text-decoration: underline ;
+    font-size: 24px;
+}
+
+.p_2line{
+    /*Колір тексту, змінений, бо не видно */
+    color : darkgreen;
+    /*Підкреслення тексту */
+    text-decoration: underline ;
+    font-size: 24px;
+}
+
+span {
+    color: darkred;
+    font-style: italic;
+
+}
+
+img {
+    margin: 10px;
+}
+
+.img_left {
+    float: left;
+}
+
+.img_right {
+    float: right;
+    width: 40%;
+}

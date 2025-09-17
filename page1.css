@@ -1,0 +1,22 @@
+body {
+    /*Колір фону */
+    background-color : lightgreen;
+    /*Колір тексту */
+    color: cornflowerblue;
+}
+
+/*Колір тексту посилання*/
+a {
+    color: darkgreen;
+}
+
+a:hover{
+    color: orange;
+    font-weight: bold;
+    transition: color 4s;
+}
+
+/*Вирівнювання для заголовків */
+h1, h2, h3 {
+    text-align: center;
+}
